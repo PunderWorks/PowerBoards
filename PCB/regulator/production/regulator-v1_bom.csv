@@ -1,0 +1,4 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,CP_Radial_D8.0mm_P3.50mm,1,100µF 63V radial 8x11.5mm,C694359
+"J1, J2, J3, J4, J5",WAGO_2601-1102_Horizontal,5,WAGO 2601-1102,C7509568
+J6,PinSocket_2x06_P2.54mm_Vertical,1,Pololu D42V55Fx socket,C3323806
