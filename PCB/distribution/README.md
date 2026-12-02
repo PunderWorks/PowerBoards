@@ -63,8 +63,8 @@ from the repository root:
 | [`production/gerbers/`](production/gerbers/) | The same files unzipped: Gerbers (X2, Protel extensions), PTH and NPTH Excellon drills, drill maps, job file |
 | [`production/bom/distribution-bom.csv`](production/bom/distribution-bom.csv) | Purchasing BOM with Mouser, DigiKey and LCSC numbers |
 | [`production/placement/distribution-pos.csv`](production/placement/distribution-pos.csv) | Placement file (mm), for an assembler |
-| [`production/pd-v1.zip`](production/pd-v1.zip) | Gerbers and drills from the KiCad Fabrication Toolkit plugin (settings in [`fabrication-toolkit-options.json`](fabrication-toolkit-options.json)); same geometry as the zip above |
-| [`production/pd-v1_bom.csv`](production/pd-v1_bom.csv), [`production/pd-v1_positions.csv`](production/pd-v1_positions.csv) | BOM and CPL in JLCPCB's assembly format, from the same plugin |
+| [`production/pd-v1.zip`](production/pd-v1.zip) | The Gerbers and drills uploaded to JLCPCB for the v1 order, from the KiCad Fabrication Toolkit plugin (settings in [`fabrication-toolkit-options.json`](fabrication-toolkit-options.json)); same geometry as the zip above |
+| [`production/pd-v1_bom.csv`](production/pd-v1_bom.csv), [`production/pd-v1_positions.csv`](production/pd-v1_positions.csv) | BOM and CPL in JLCPCB's assembly format, from the same v1 export |
 | [`production/netlist.ipc`](production/netlist.ipc) | IPC-D-356 netlist, for the fab's electrical test |
 
 Board options: **45.5 x 37 mm, 2 layers, 1.6 mm FR-4, 1 oz copper, blue solder mask, white silkscreen**,
