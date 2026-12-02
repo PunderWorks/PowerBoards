@@ -68,6 +68,9 @@ from the repository root:
 | [`production/gerbers/`](production/gerbers/) | The same files unzipped: Gerbers (X2, Protel extensions), PTH and NPTH Excellon drills, drill maps, job file |
 | [`production/bom/distribution-inline-bom.csv`](production/bom/distribution-inline-bom.csv) | Purchasing BOM with Mouser, DigiKey and LCSC numbers |
 | [`production/placement/distribution-inline-pos.csv`](production/placement/distribution-inline-pos.csv) | Placement file (mm), for an assembler |
+| [`production/pd-inline-v1.zip`](production/pd-inline-v1.zip) | Gerbers and drills from the KiCad Fabrication Toolkit plugin (settings in [`fabrication-toolkit-options.json`](fabrication-toolkit-options.json)); same geometry as the zip above |
+| [`production/pd-inline-v1_bom.csv`](production/pd-inline-v1_bom.csv), [`production/pd-inline-v1_positions.csv`](production/pd-inline-v1_positions.csv) | BOM and CPL in JLCPCB's assembly format, from the same plugin |
+| [`production/netlist.ipc`](production/netlist.ipc) | IPC-D-356 netlist, for the fab's electrical test |
 
 Board options: **65.5 x 24 mm, 2 layers, 1.6 mm FR-4, 1 oz copper, blue solder mask, white silkscreen**,
 any surface finish (HASL lead-free is fine). Every feature is far above standard fab minimums. The five terminals are through-hole and quick to hand-solder; JLCPCB can also assemble them (LCSC C7509568).

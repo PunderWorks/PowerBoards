@@ -86,6 +86,9 @@ from the repository root:
 | [`production/gerbers/`](production/gerbers/) | The same files unzipped: Gerbers (X2, Protel extensions), PTH and NPTH Excellon drills, drill maps, job file |
 | [`production/bom/regulator-bom.csv`](production/bom/regulator-bom.csv) | Purchasing BOM with Mouser, DigiKey and LCSC numbers |
 | [`production/placement/regulator-pos.csv`](production/placement/regulator-pos.csv) | Placement file (mm), for an assembler |
+| [`production/regulator-v1.zip`](production/regulator-v1.zip) | Gerbers and drills from the KiCad Fabrication Toolkit plugin (settings in [`fabrication-toolkit-options.json`](fabrication-toolkit-options.json)); same geometry as the zip above |
+| [`production/regulator-v1_bom.csv`](production/regulator-v1_bom.csv), [`production/regulator-v1_positions.csv`](production/regulator-v1_positions.csv) | BOM and CPL in JLCPCB's assembly format, from the same plugin |
+| [`production/netlist.ipc`](production/netlist.ipc) | IPC-D-356 netlist, for the fab's electrical test |
 
 Board options: **55.5 x 46 mm, 2 layers, 1.6 mm FR-4, 1 oz copper, blue solder mask, white silkscreen**,
 any surface finish (HASL lead-free is fine). Every feature is far above standard fab minimums. All seven parts are through-hole; JLCPCB can assemble them (it has LCSC numbers for all three line items), but they are quick to hand-solder. The Pololu module and the spacer hardware are bought separately (see What to buy).
