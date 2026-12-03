@@ -38,6 +38,7 @@ steps and the design decisions behind it. The purchasing BOM for each is in
 | `PCB/<board>/production/` | Fab outputs: `bom/` (the purchasing BOM), `gerbers/`, `jlcpcb/`, `placement/` |
 | [`PCB/libraries/`](PCB/libraries) | KiCad footprints (`PowerBoards.pretty`) and 3D models shared by all boards |
 | [`PCB/datasheets/`](PCB/datasheets) | Manufacturer datasheets for the parts used, shared by all boards |
+| [`standoffs/`](standoffs) | 3D-printable standoffs for each board (STL, STEP and the Fusion source) |
 | [`scripts/export_production.sh`](scripts/export_production.sh) | Regenerates every board's `production/` files |
 | [`scripts/spice/`](scripts/spice) | ngspice simulations of the power, enable and protection circuits |
 | [`graphics/`](graphics) | Logos and images |
