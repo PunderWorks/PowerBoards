@@ -13,6 +13,14 @@ passive components. For a long, narrow version with five terminals in one row, s
   <img src="assets/distribution-angle.png" alt="Distribution board at an angle, showing the two rows of lever terminals" width="70%">
 </p>
 
+## Photos
+
+<p align="center">
+  <img src="assets/power-distribution-assembled.jpg" alt="Assembled distribution board: six WAGO lever terminals in two rows of three, with the wire and current ratings on the side strips" width="32%">
+  <img src="assets/power-distribution-top.jpg" alt="Bare distribution board, top: six terminal footprints marked + and -, the 17.5 A and 16 AWG rating above and the wire size and strip length below" width="32%">
+  <img src="assets/power-distribution-bottom.jpg" alt="Bare distribution board, bottom: the PunderWorks logo, POWER DISTRIBUTION v1.0, and the IEC and UL ratings" width="32%">
+</p>
+
 ## Features
 
 - **One in, five out, any way round.** Every terminal is the same, so any one can be the input.
