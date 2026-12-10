@@ -34,7 +34,7 @@ steps and the design decisions behind it. The purchasing BOM for each is in
 | [`PCB/libraries/stackup/`](PCB/libraries/stackup) | `parts.kdl`, the Stackup parts shared by every board |
 | `PCB/<board>/diagrams/` | Layout floorplans for circuits with real layout stakes (switching loops, thermal pads, high-current paths) |
 | `PCB/<board>/analysis/` | Generated analysis output. Only `manifest.json` is committed |
-| `PCB/<board>/assets/` | Board renders used in the READMEs |
+| `PCB/<board>/assets/` | Board renders and photos used in the READMEs |
 | `PCB/<board>/production/` | Fab outputs: `bom/` (the purchasing BOM), `gerbers/`, `jlcpcb/`, `placement/` |
 | [`PCB/libraries/`](PCB/libraries) | KiCad footprints (`PowerBoards.pretty`) and 3D models shared by all boards |
 | [`PCB/datasheets/`](PCB/datasheets) | Manufacturer datasheets for the parts used, shared by all boards |

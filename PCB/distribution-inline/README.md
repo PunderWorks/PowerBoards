@@ -16,6 +16,14 @@ only the layout differs, and that is described here.
   <img src="assets/distribution-inline-angle.png" alt="Inline distribution board at an angle, showing the row of five lever terminals" width="70%">
 </p>
 
+## Photos
+
+<p align="center">
+  <img src="assets/power-distribution-inline-assembled.jpg" alt="Assembled inline distribution board: five WAGO lever terminals in a row, with the ratings printed alongside" width="32%">
+  <img src="assets/power-distribution-inline-top.jpg" alt="Bare inline distribution board, top: five terminal footprints marked + and -, with the current, wire size and strip length ratings alongside" width="32%">
+  <img src="assets/power-distribution-inline-bottom.jpg" alt="Bare inline distribution board, bottom: POWER DISTRIBUTION v1.0, the IEC and UL ratings and the PunderWorks logo" width="32%">
+</p>
+
 ## Features
 
 - **One in, four out, any way round.** Every terminal is the same, so any one can be the input.
