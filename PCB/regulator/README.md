@@ -64,9 +64,9 @@ exported from the Stackup design (`stackup bom PCB/regulator/stackup/board.kdl -
 
 | Qty | Ref | Part | Manufacturer / MPN | Mouser | DigiKey | LCSC |
 |---|---|---|---|---|---|---|
-| 5 | J1-J5 | Lever terminal, 2-pole, 3.5 mm, horizontal entry | WAGO 2601-1102 | 1089-2601-1102 | 2946-2601-1102-ND | C7509568 |
-| 1 | J6 | Module socket: female header 2x6, 2.54 mm, through-hole | Samtec SSW-106-01-T-D | 200-SSW10601TD | 612-SSW-106-01-T-D-ND | C3323806 |
-| 1 | C1 | Electrolytic capacitor, 100 µF 63 V, radial 8 x 11.5 mm, 3.5 mm lead spacing | Rubycon 63ZLJ100M8X11.5 | 232-63ZLJ100M8X11.5 | 1189-63ZLJ100M8X11.5-ND | C694359 |
+| 5 | J1-J5 | Lever terminal, 2-pole, 3.5 mm, horizontal entry | WAGO 2601-1102 | [1089-2601-1102](https://www.mouser.com/ProductDetail/1089-2601-1102) | [2946-2601-1102-ND](https://www.digikey.com/en/products/result?keywords=2946-2601-1102-ND) | [C7509568](https://www.lcsc.com/search?q=C7509568) |
+| 1 | J6 | Module socket: female header 2x6, 2.54 mm, through-hole | Samtec SSW-106-01-T-D | [200-SSW10601TD](https://www.mouser.com/ProductDetail/200-SSW10601TD) | [612-SSW-106-01-T-D-ND](https://www.digikey.com/en/products/result?keywords=612-SSW-106-01-T-D-ND) | [C3323806](https://www.lcsc.com/search?q=C3323806) |
+| 1 | C1 | Electrolytic capacitor, 100 µF 63 V, radial 8 x 11.5 mm, 3.5 mm lead spacing | Rubycon 63ZLJ100M8X11.5 | [232-63ZLJ100M8X11.5](https://www.mouser.com/ProductDetail/232-63ZLJ100M8X11.5) | [1189-63ZLJ100M8X11.5-ND](https://www.digikey.com/en/products/result?keywords=1189-63ZLJ100M8X11.5-ND) | [C694359](https://www.lcsc.com/search?q=C694359) |
 
 Substitutes: Sullins PPTC062LFBN-RC for J6. For C1, any low-impedance 100 µF 63 V (or higher)
 105 °C electrolytic that is 8 mm in diameter with 3.5 mm lead spacing; a 10 mm can has 5 mm spacing
