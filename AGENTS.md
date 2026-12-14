@@ -7,8 +7,12 @@ for the board list and status.
 
 - **Distribution** (`PCB/distribution/`): six interchangeable WAGO 2601 lever terminals over shared V+ and
   GND planes. Any terminal can be the input. No active or passive components.
-- **Regulator** (`PCB/regulator/`): not started. Its requirements and design decisions go in
-  [PCB/regulator/README.md](PCB/regulator/README.md) once they are settled.
+- **Distribution, inline** (`PCB/distribution-inline/`): the distribution board with five terminals in a
+  single row.
+- **Regulator** (`PCB/regulator/`): a plug-in Pololu D42V55Fx step-down module feeding four WAGO 2601
+  outputs over V+ and GND planes, with one battery input terminal and an input capacitor.
+
+All three are at v1, fabricated and assembled.
 
 Each board's README records its requirements and the decisions behind them. Read it before changing that
 board, and add to it rather than re-deciding something already settled there.

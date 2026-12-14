@@ -16,9 +16,9 @@ is the source of truth for the circuit; there are no KiCad schematics. The layou
 
 | Board | Folder | Purpose | Status |
 |---|---|---|---|
-| Regulator | [`PCB/regulator/`](PCB/regulator) | A plug-in Pololu D42V55Fx regulator (any output version: 5 V, 12 V, ...) feeding four WAGO 2601 outputs over V+ and GND planes. 9-32 V in, 6 A out (5 A with the 12 V module) | Design done, first-pass layout |
-| Distribution | [`PCB/distribution/`](PCB/distribution) | Six interchangeable power terminals in a 3 x 2 grid (any one can be the input) over shared V+ and GND planes, WAGO 2601 lever terminals. 17.5 A total | Initial layout done |
-| Distribution, inline | [`PCB/distribution-inline/`](PCB/distribution-inline) | The distribution board with five terminals in a single row (65.5 x 24 mm). 17.5 A total | Initial layout done |
+| Regulator | [`PCB/regulator/`](PCB/regulator) | A plug-in Pololu D42V55Fx regulator (any output version: 5 V, 12 V, ...) feeding four WAGO 2601 outputs over V+ and GND planes. 9-32 V in, 6 A out (5 A with the 12 V module) | v1 fabricated and assembled |
+| Distribution | [`PCB/distribution/`](PCB/distribution) | Six interchangeable power terminals in a 3 x 2 grid (any one can be the input) over shared V+ and GND planes, WAGO 2601 lever terminals. 17.5 A total | v1 fabricated and assembled |
+| Distribution, inline | [`PCB/distribution-inline/`](PCB/distribution-inline) | The distribution board with five terminals in a single row (65.5 x 24 mm). 17.5 A total | v1 fabricated and assembled |
 
 Each board's README has its ratings, a parts list with Mouser, DigiKey and LCSC numbers, assembly
 steps and the design decisions behind it. The purchasing BOM for each is in
