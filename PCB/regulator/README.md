@@ -17,8 +17,9 @@ Swapping the module changes the board's output; nothing else on the board change
 ## Photos
 
 <p align="center">
-  <img src="assets/power-regulator-top.jpg" alt="Regulator board, top, with only the input capacitor fitted: the battery terminal footprint at the top right, the Pololu D42V55Fx socket outline with its pin labels, four output terminal footprints down the left, and the VOUT write-in box" width="40%">
-  <img src="assets/power-regulator-bottom.jpg" alt="Regulator board, bottom: the PunderWorks logo, POWER REGULATOR v1.0 with the D42V55Fx 6 A rating, and the QR code to this repository" width="40%">
+  <img src="assets/power-regulator-assembled.jpg" alt="Assembled regulator board: the input lever terminal at the top right, four output lever terminals down the left, the input capacitor at the top, a Pololu D42V55F5 module plugged into the socket, and 5V written in the VOUT box" width="32%">
+  <img src="assets/power-regulator-top.jpg" alt="Regulator board, top, with only the input capacitor fitted: the battery terminal footprint at the top right, the Pololu D42V55Fx socket outline with its pin labels, four output terminal footprints down the left, and the VOUT write-in box" width="32%">
+  <img src="assets/power-regulator-bottom.jpg" alt="Regulator board, bottom: the PunderWorks logo, POWER REGULATOR v1.0 with the D42V55Fx 6 A rating, and the QR code to this repository" width="32%">
 </p>
 
 ## Features
