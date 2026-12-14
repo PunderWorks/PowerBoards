@@ -55,7 +55,7 @@ the Stackup design (`stackup bom PCB/distribution/stackup/board.kdl --locked`).
 
 | Qty | Ref | Part | Manufacturer / MPN | Mouser | DigiKey | LCSC |
 |---|---|---|---|---|---|---|
-| 6 | J1-J6 | Lever terminal, 2-pole, 3.5 mm, horizontal entry | WAGO 2601-1102 | 1089-2601-1102 | 2946-2601-1102-ND | C7509568 |
+| 6 | J1-J6 | Lever terminal, 2-pole, 3.5 mm, horizontal entry | WAGO 2601-1102 | [1089-2601-1102](https://www.mouser.com/ProductDetail/1089-2601-1102) | [2946-2601-1102-ND](https://www.digikey.com/en/products/result?keywords=2946-2601-1102-ND) | [C7509568](https://www.lcsc.com/search?q=C7509568) |
 | 4 | — | M3 screws and standoffs to mount the board (not on the BOM) | Any; metal is fine, copper is kept clear of the holes | | | |
 
 The 2601-3102 is the vertical, top-entry version of the same block; it is not a substitute.
