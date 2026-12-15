@@ -32,8 +32,8 @@ Swapping the module changes the board's output; nothing else on the board change
 - **Protected input.** The module has reverse-polarity, over-current and over-temperature
   protection. An input capacitor on the board damps the voltage spike when a charged battery is
   plugged in (simulated: 42 V worst case instead of 57 V, against the module's 60 V limit).
-- **Label it.** A blank `VOUT` box on the silkscreen for the voltage of the module fitted, `+`/`-`
-  behind every terminal, and the ratings printed on both sides.
+- **Label it.** `VIN` beside the input terminal, a blank `VOUT` box on the silkscreen for the
+  voltage of the module fitted, `+`/`-` behind every terminal, and the ratings printed on both sides.
 - **All through-hole.** Seven parts plus the module, easy to hand-solder.
 
 ## Ratings
@@ -94,7 +94,7 @@ from the repository root:
 | [`production/gerbers/`](production/gerbers/) | The same files unzipped: Gerbers (X2, Protel extensions), PTH and NPTH Excellon drills, drill maps, job file |
 | [`production/bom/regulator-bom.csv`](production/bom/regulator-bom.csv) | Purchasing BOM with Mouser, DigiKey and LCSC numbers |
 | [`production/placement/regulator-pos.csv`](production/placement/regulator-pos.csv) | Placement file (mm), for an assembler |
-| [`production/regulator-v1.zip`](production/regulator-v1.zip) | The Gerbers and drills uploaded to JLCPCB for the v1 order, from the KiCad Fabrication Toolkit plugin (settings in [`fabrication-toolkit-options.json`](fabrication-toolkit-options.json)); same geometry as the zip above |
+| [`production/regulator-v1.zip`](production/regulator-v1.zip) | The Gerbers and drills uploaded to JLCPCB for the v1 order, from the KiCad Fabrication Toolkit plugin (settings in [`fabrication-toolkit-options.json`](fabrication-toolkit-options.json)); same geometry as the zip above. Regenerated after the v1 order to add the `VIN` label, so the boards that order made don't have it |
 | [`production/regulator-v1_bom.csv`](production/regulator-v1_bom.csv), [`production/regulator-v1_positions.csv`](production/regulator-v1_positions.csv) | BOM and CPL in JLCPCB's assembly format, from the same v1 export |
 | [`production/netlist.ipc`](production/netlist.ipc) | IPC-D-356 netlist, for the fab's electrical test |
 
@@ -174,7 +174,10 @@ VRP and GND pins); VRP is a 1.0 mm trace from the socket to C1.
   with the reason.
 - **Four M3 corner holes** with 8 mm copper keep-outs on both layers, so metal screws and standoffs are
   safe, as on the distribution board.
-- **Silkscreen:** input range and wire size on the left strip. On the right strip, "OUT: 6A MAX TOTAL"
+- **Silkscreen:** input range and wire size on the left strip. `VIN`, vertical in the gap between
+  the input terminal and the module outline, marks which terminal is the input. It was added after
+  the first v1 order, whose boards don't have it; without it the input was easy to miss when
+  assembling one. Only the silkscreen changed, so the board is still v1. On the right strip, "OUT: 6A MAX TOTAL"
   and a blank box labelled `VOUT` for the builder to write in the output voltage of the module fitted;
   the board isn't tied to 5 V or 12 V, so it names no versions. "ANY OUTPUT VERSION" and the pin names
   sit inside the module outline. The back has the title and "D42V55Fx 6A MAX TOTAL". 6 A is the board's
