@@ -22912,6 +22912,17 @@
 			)
 		)
 	)
+	(gr_text "VIN"
+		(at 119.45 107.3 90)
+		(layer "F.SilkS")
+		(uuid "cb731039-78d2-4903-9c2f-c889892e0e05")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.225)
+			)
+		)
+	)
 	(gr_text "POLOLU D42V55Fx"
 		(at 134.5 104.2 0)
 		(layer "F.SilkS")
